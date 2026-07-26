@@ -1,0 +1,105 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff2b2;
+}
+
+/* CABEÇALHO */
+#cabecalho {
+    background-color: #006341;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MENU */
+#cabecalho nav {
+    background-color: #ffd100;
+    padding: 10px;
+}
+
+#cabecalho nav a {
+    color: #006341;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+#fundo-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    font-size: 19px;
+}
+
+/* CAIXAS */
+section {
+    background-color: white;
+    width: 85%;
+    max-width: 950px;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+/* IMAGEM */
+section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* BOTÃO */
+button {
+    background-color: #006341;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+#rodape {
+    background-color: #006341;
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+/* TEXTO DO FOOTER */
+.footer-texto {
+    text-align: center;
+}
+
+/* BOTÃO À DIREITA */
+.topo {
+    position: absolute;
+    right: 20px;
+
+    background-color: #ffd100;
+    color: #006341;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.topo:hover {
+    background-color: #ffe766;
+}
